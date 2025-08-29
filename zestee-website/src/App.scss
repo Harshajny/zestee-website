@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "./colors.scss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body{
+    color:$brownPrimary;
+    font-family: 'Poppins', sans-serif;
+    background-color:$gradientBackground;
+    font-size:16px;
+    margin:0%;
+    padding:0%;
+}
